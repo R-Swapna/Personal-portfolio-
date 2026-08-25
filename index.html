@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swapna — Data Scientist &amp; ML Engineer</title>
+<meta name="description" content="Portfolio of Swapna, Data Scientist & ML Engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">S<span class="brand-dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primaryNav" class="primary-nav">
+      <a href="#about">about</a>
+      <a href="#projects">projects</a>
+      <a href="#skills">skills</a>
+      <a href="#contact">contact</a>
+      <a href="#contact" class="nav-cta">say hi →</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">// portfolio · v1.0</p>
+        <h1>Swapna</h1>
+        <p class="hero-role">Data Scientist &amp; ML&nbsp;Engineer</p>
+        <p class="hero-lede">I build models that hold up outside the notebook — from noisy raw data to systems running quietly in production.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <aside class="model-card" aria-label="Model card summary">
+        <div class="model-card-head">
+          <span>model_card.yaml</span>
+          <span class="dot-row"><i></i><i></i><i></i></span>
+        </div>
+        <dl class="model-card-body">
+          <div><dt>role</dt><dd>Data Scientist / ML Engineer</dd></div>
+          <div><dt>focus</dt><dd>forecasting, NLP, MLOps</dd></div>
+          <div><dt>stack</dt><dd>python, pytorch, sql, aws</dd></div>
+          <div><dt>based_in</dt><dd>Remote / Open to relocate</dd></div>
+          <div><dt>status</dt><dd><span class="status-live">● available for work</span></dd></div>
+        </dl>
+        <svg class="loss-curve" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true">
+          <polyline points="0,10 20,22 40,30 60,42 80,48 100,55 120,58 140,62 160,66 180,68 200,72 220,74 240,77 260,79 280,81 300,82" />
+        </svg>
+        <p class="model-card-caption">validation loss — 16 epochs</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section wrap">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a data scientist who likes the unglamorous middle of the ML lifecycle — cleaning the dataset nobody wants to touch,
+        writing the eval that catches the bug before it ships, and turning a promising notebook into something a team can rely on.
+        Recent work spans demand forecasting, applied NLP, and building the pipelines that keep models honest after launch.
+      </p>
+      <ul class="about-facts">
+        <li><span>4+ yrs</span>applied ML &amp; analytics</li>
+        <li><span>12</span>models shipped to production</li>
+        <li><span>3</span>industries — retail, fintech, health</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section wrap">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="projects-list">
+
+      <article class="project">
+        <div class="project-meta">
+          <h3>Demand Forecasting Engine</h3>
+          <p class="project-desc">Gradient-boosted forecasting pipeline for retail SKU demand, cutting stockout rate by 18% across 40+ stores.</p>
+          <div class="tags">
+            <span>python</span><span>lightgbm</span><span>airflow</span><span>aws</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="#">Code ↗</a>
+          <a href="#">Write-up ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta">
+          <h3>Support Ticket Classifier</h3>
+          <p class="project-desc">Fine-tuned transformer that routes inbound support tickets by intent, reducing manual triage time by 60%.</p>
+          <div class="tags">
+            <span>pytorch</span><span>huggingface</span><span>fastapi</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="#">Code ↗</a>
+          <a href="#">Write-up ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta">
+          <h3>Model Monitoring Dashboard</h3>
+          <p class="project-desc">Drift and performance monitoring layer for production models, with alerting on feature and prediction drift.</p>
+          <div class="tags">
+            <span>python</span><span>evidently</span><span>grafana</span><span>docker</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="#">Code ↗</a>
+          <a href="#">Write-up ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-meta">
+          <h3>Churn Prediction &amp; Uplift Model</h3>
+          <p class="project-desc">Two-stage churn and uplift model used to target retention offers, improving campaign ROI by 2.3x.</p>
+          <div class="tags">
+            <span>scikit-learn</span><span>sql</span><span>dbt</span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="#">Code ↗</a>
+          <a href="#">Write-up ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section wrap">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2>Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Languages</h3>
+        <div class="tags"><span>Python</span><span>SQL</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>ML &amp; DL</h3>
+        <div class="tags"><span>PyTorch</span><span>scikit-learn</span><span>LightGBM</span><span>Hugging Face</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Data &amp; Pipelines</h3>
+        <div class="tags"><span>Airflow</span><span>dbt</span><span>Spark</span><span>Pandas</span></div>
+      </div>
+      <div class="skill-group">
+        <h3>Infra &amp; Tools</h3>
+        <div class="tags"><span>AWS</span><span>Docker</span><span>Git</span><span>Grafana</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section wrap contact-section">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2>Contact</h2>
+    </div>
+    <p class="contact-lede">Have a role, a dataset, or a problem worth modeling? I'd like to hear about it.</p>
+    <div class="contact-links">
+      <a href="mailto:swapna@example.com">swapna@example.com</a>
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="#">Resume ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <p>© <span id="year"></span> Swapna. Built with HTML &amp; CSS.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
